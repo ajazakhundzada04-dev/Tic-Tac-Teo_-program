@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tic-Tac-Teo_ program/Tic-Tac-Teo_ program.vcxproj" />
+</Solution>
